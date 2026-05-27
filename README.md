@@ -60,14 +60,6 @@ Software developer dedicated to designing and implementing scalable digital solu
   </tr>
 </table>
 
-
----
-
-### 🌟 Featured Projects
-
-- [HelpDesk Backend](https://github.com/Alcino-Luvualo/HelpDesk-Backend)
-- [Alquimia](https://u-topico.vercel.app/)
-- [BiteOrder](https://biteorder.netlify.app/)
 ---
 
 ### 🏷️ Badges
